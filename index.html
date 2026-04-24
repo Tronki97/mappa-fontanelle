@@ -1,0 +1,3909 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5bcb3ebf194cbccd47ce383faa5e9f6b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5bcb3ebf194cbccd47ce383faa5e9f6b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5bcb3ebf194cbccd47ce383faa5e9f6b = L.map(
+                "map_5bcb3ebf194cbccd47ce383faa5e9f6b",
+                {
+                    center: [41.9028, 12.4964],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_1c0c8da3a17eb99961d4726f8b3ee149 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_1c0c8da3a17eb99961d4726f8b3ee149.addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+            var marker_c043d6dbbfafeba445bb9b2cd38426a0 = L.marker(
+                [44.5135054, 11.3188258],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_54639e557f446d1f6e422b1f8abe1c8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a03fe484a60ca8babe1f7e8253ac85bb = $(`<div id="html_a03fe484a60ca8babe1f7e8253ac85bb" style="width: 100.0%; height: 100.0%;">Via Umberto Terracini 34 (Bologna)   location: Ingresso</div>`)[0];
+                popup_54639e557f446d1f6e422b1f8abe1c8d.setContent(html_a03fe484a60ca8babe1f7e8253ac85bb);
+            
+        
+
+        marker_c043d6dbbfafeba445bb9b2cd38426a0.bindPopup(popup_54639e557f446d1f6e422b1f8abe1c8d)
+        ;
+
+        
+    
+    
+            marker_c043d6dbbfafeba445bb9b2cd38426a0.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_9396e49aa87faa6a41809ab78317428e = L.marker(
+                [44.5141813, 11.320699],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_838b20e3496351b99faf737ea2adb5d3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_511c004e3118cbe164899646d6eebdbd = $(`<div id="html_511c004e3118cbe164899646d6eebdbd" style="width: 100.0%; height: 100.0%;">Via Umberto Terracini 28 (Bologna)   location: Primo piano corpo aule</div>`)[0];
+                popup_838b20e3496351b99faf737ea2adb5d3.setContent(html_511c004e3118cbe164899646d6eebdbd);
+            
+        
+
+        marker_9396e49aa87faa6a41809ab78317428e.bindPopup(popup_838b20e3496351b99faf737ea2adb5d3)
+        ;
+
+        
+    
+    
+            marker_9396e49aa87faa6a41809ab78317428e.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_034371594742fc9ba8fc3d63124c3806 = L.marker(
+                [44.1442106, 12.2484211],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_d74469f7d6c022cd82fc7961b7a76ae5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3fe4d5e48c5c65eb035bbbd90a82a8a = $(`<div id="html_a3fe4d5e48c5c65eb035bbbd90a82a8a" style="width: 100.0%; height: 100.0%;">Piazza Aldo Moro 90 (Cesena)   location: Corridoio 2° p.</div>`)[0];
+                popup_d74469f7d6c022cd82fc7961b7a76ae5.setContent(html_a3fe4d5e48c5c65eb035bbbd90a82a8a);
+            
+        
+
+        marker_034371594742fc9ba8fc3d63124c3806.bindPopup(popup_d74469f7d6c022cd82fc7961b7a76ae5)
+        ;
+
+        
+    
+    
+            marker_034371594742fc9ba8fc3d63124c3806.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d9bd358e185212a0a1f310576605e188 = L.marker(
+                [44.1567351, 12.2440417],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_fe02080462779f2cbae0eff42b501572 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_edfceeed4dbf5cd886eebcfa2b0ddd37 = $(`<div id="html_edfceeed4dbf5cd886eebcfa2b0ddd37" style="width: 100.0%; height: 100.0%;">Piazza Goidanich 60 (Cesena)   location: Laboratori pt</div>`)[0];
+                popup_fe02080462779f2cbae0eff42b501572.setContent(html_edfceeed4dbf5cd886eebcfa2b0ddd37);
+            
+        
+
+        marker_d9bd358e185212a0a1f310576605e188.bindPopup(popup_fe02080462779f2cbae0eff42b501572)
+        ;
+
+        
+    
+    
+            marker_d9bd358e185212a0a1f310576605e188.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5fe56187ca7f82a019e089e34b5eda4e = L.marker(
+                [44.1567351, 12.2440417],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_5cb946d278517396812d4f6450d56471 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3eb73ecc30ceb8081e1296833a6e8728 = $(`<div id="html_3eb73ecc30ceb8081e1296833a6e8728" style="width: 100.0%; height: 100.0%;">Piazza Goidanich 60 (Cesena)   location: Vecchia area ristoro</div>`)[0];
+                popup_5cb946d278517396812d4f6450d56471.setContent(html_3eb73ecc30ceb8081e1296833a6e8728);
+            
+        
+
+        marker_5fe56187ca7f82a019e089e34b5eda4e.bindPopup(popup_5cb946d278517396812d4f6450d56471)
+        ;
+
+        
+    
+    
+            marker_5fe56187ca7f82a019e089e34b5eda4e.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_6add86f9fc10ef3da7f9196e0a50fbd4 = L.marker(
+                [44.14771, 12.2356534],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_1f5d7a0b2af7ced0b31a7ffae59ebcbc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_013f47c3a9e23051dbd555bc2c95f69b = $(`<div id="html_013f47c3a9e23051dbd555bc2c95f69b" style="width: 100.0%; height: 100.0%;">via dell'Università 50 (Cesena)   location: Laboratorio modelli primo piano</div>`)[0];
+                popup_1f5d7a0b2af7ced0b31a7ffae59ebcbc.setContent(html_013f47c3a9e23051dbd555bc2c95f69b);
+            
+        
+
+        marker_6add86f9fc10ef3da7f9196e0a50fbd4.bindPopup(popup_1f5d7a0b2af7ced0b31a7ffae59ebcbc)
+        ;
+
+        
+    
+    
+            marker_6add86f9fc10ef3da7f9196e0a50fbd4.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_8f5d38ededea41fe4caaad7a9436d23b = L.marker(
+                [44.14771, 12.2356534],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_eff3284bd80e482f095010340e3bb72e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_16b5271523ad80b6098f30688b5d29ca = $(`<div id="html_16b5271523ad80b6098f30688b5d29ca" style="width: 100.0%; height: 100.0%;">via dell'Università 50 (Cesena)   location: Laboratori ingegneria biomeccanica pt</div>`)[0];
+                popup_eff3284bd80e482f095010340e3bb72e.setContent(html_16b5271523ad80b6098f30688b5d29ca);
+            
+        
+
+        marker_8f5d38ededea41fe4caaad7a9436d23b.bindPopup(popup_eff3284bd80e482f095010340e3bb72e)
+        ;
+
+        
+    
+    
+            marker_8f5d38ededea41fe4caaad7a9436d23b.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5da6200d208d479e5d2685567bca96e5 = L.marker(
+                [44.5146809, 11.4064243],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_6caeb1b330fb8ce92fe217b7ca71e04a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_699af74ec3028a3704c64b01aa6a29d6 = $(`<div id="html_699af74ec3028a3704c64b01aa6a29d6" style="width: 100.0%; height: 100.0%;">Viale Giuseppe Fanin 42 (Bologna)   location: P.t. ala ovest mappa 37</div>`)[0];
+                popup_6caeb1b330fb8ce92fe217b7ca71e04a.setContent(html_699af74ec3028a3704c64b01aa6a29d6);
+            
+        
+
+        marker_5da6200d208d479e5d2685567bca96e5.bindPopup(popup_6caeb1b330fb8ce92fe217b7ca71e04a)
+        ;
+
+        
+    
+    
+            marker_5da6200d208d479e5d2685567bca96e5.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_941e2379c400335287d859b7bfcbd4d4 = L.marker(
+                [44.5148862, 11.4068973],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_838738772f0696675a1c527f9b4ab0f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_842ce651d9f9c526c5c2c6dda05ca083 = $(`<div id="html_842ce651d9f9c526c5c2c6dda05ca083" style="width: 100.0%; height: 100.0%;">Viale Giuseppe Fanin 44 (Bologna)   location: Secondo piano sala ristoro</div>`)[0];
+                popup_838738772f0696675a1c527f9b4ab0f1.setContent(html_842ce651d9f9c526c5c2c6dda05ca083);
+            
+        
+
+        marker_941e2379c400335287d859b7bfcbd4d4.bindPopup(popup_838738772f0696675a1c527f9b4ab0f1)
+        ;
+
+        
+    
+    
+            marker_941e2379c400335287d859b7bfcbd4d4.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_25a2d0c970ab68a5ab2f48c738e7b667 = L.marker(
+                [44.5139252, 11.4072641],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_146f2a874b7b193d8bc84277cde0b42c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_44537c73515ba8d74b3554217fbef2ed = $(`<div id="html_44537c73515ba8d74b3554217fbef2ed" style="width: 100.0%; height: 100.0%;">Viale Giuseppe Fanin 50 (Bologna)   location: TUBE - Area ristoro quarto piano</div>`)[0];
+                popup_146f2a874b7b193d8bc84277cde0b42c.setContent(html_44537c73515ba8d74b3554217fbef2ed);
+            
+        
+
+        marker_25a2d0c970ab68a5ab2f48c738e7b667.bindPopup(popup_146f2a874b7b193d8bc84277cde0b42c)
+        ;
+
+        
+    
+    
+            marker_25a2d0c970ab68a5ab2f48c738e7b667.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a5e39e4f873a867732a4c88140d325fa = L.marker(
+                [44.498507, 11.356109],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_474baddfe8bc3cf684b717f66baeadfd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_371615fb6e4d6af9b18affa053b61529 = $(`<div id="html_371615fb6e4d6af9b18affa053b61529" style="width: 100.0%; height: 100.0%;">Piazza di porta San Donato 2 (Bologna)   location: Atrio ascensore</div>`)[0];
+                popup_474baddfe8bc3cf684b717f66baeadfd.setContent(html_371615fb6e4d6af9b18affa053b61529);
+            
+        
+
+        marker_a5e39e4f873a867732a4c88140d325fa.bindPopup(popup_474baddfe8bc3cf684b717f66baeadfd)
+        ;
+
+        
+    
+    
+            marker_a5e39e4f873a867732a4c88140d325fa.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_6af2fa8923f9768411041456582ceb94 = L.marker(
+                [44.5005216, 11.3546384],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_6b309c7032e317c8681c64c49433ae65 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ecc39e92650376184ac74f4fc6b2b463 = $(`<div id="html_ecc39e92650376184ac74f4fc6b2b463" style="width: 100.0%; height: 100.0%;">Via Filippo Re 6 (Bologna)   location: Atrio</div>`)[0];
+                popup_6b309c7032e317c8681c64c49433ae65.setContent(html_ecc39e92650376184ac74f4fc6b2b463);
+            
+        
+
+        marker_6af2fa8923f9768411041456582ceb94.bindPopup(popup_6b309c7032e317c8681c64c49433ae65)
+        ;
+
+        
+    
+    
+            marker_6af2fa8923f9768411041456582ceb94.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_c1bc5b6577def359ef3c2037f1337fad = L.marker(
+                [44.5003995, 11.3552849],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_1d9b6b45ae947682fa6aee9d5221fa87 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e8a65f0ab29151ce267a017c6e99cd9 = $(`<div id="html_0e8a65f0ab29151ce267a017c6e99cd9" style="width: 100.0%; height: 100.0%;">Via Filippo Re 8 (Bologna)   location: 1° p. sala ristoro</div>`)[0];
+                popup_1d9b6b45ae947682fa6aee9d5221fa87.setContent(html_0e8a65f0ab29151ce267a017c6e99cd9);
+            
+        
+
+        marker_c1bc5b6577def359ef3c2037f1337fad.bindPopup(popup_1d9b6b45ae947682fa6aee9d5221fa87)
+        ;
+
+        
+    
+    
+            marker_c1bc5b6577def359ef3c2037f1337fad.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_3da7304d2c9be0b379fd14c46eead91a = L.marker(
+                [44.4998428, 11.3531442],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_06cbd1901c74dfce2be1616fa752d015 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d7215946660c75c82bb906bcc76feedf = $(`<div id="html_d7215946660c75c82bb906bcc76feedf" style="width: 100.0%; height: 100.0%;">Via Irnerio 42 (Bologna)   location: Ingresso</div>`)[0];
+                popup_06cbd1901c74dfce2be1616fa752d015.setContent(html_d7215946660c75c82bb906bcc76feedf);
+            
+        
+
+        marker_3da7304d2c9be0b379fd14c46eead91a.bindPopup(popup_06cbd1901c74dfce2be1616fa752d015)
+        ;
+
+        
+    
+    
+            marker_3da7304d2c9be0b379fd14c46eead91a.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ef5e996f33e3d9da4a8cacbeaab22d98 = L.marker(
+                [44.4992664, 11.3538982],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_f4d60a02b9f09c9773fcb47cd7d588bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3fede8652c00c55e8af41a357aad5a2 = $(`<div id="html_a3fede8652c00c55e8af41a357aad5a2" style="width: 100.0%; height: 100.0%;">Via Irnerio 46 (Bologna)   location: Pt</div>`)[0];
+                popup_f4d60a02b9f09c9773fcb47cd7d588bd.setContent(html_a3fede8652c00c55e8af41a357aad5a2);
+            
+        
+
+        marker_ef5e996f33e3d9da4a8cacbeaab22d98.bindPopup(popup_f4d60a02b9f09c9773fcb47cd7d588bd)
+        ;
+
+        
+    
+    
+            marker_ef5e996f33e3d9da4a8cacbeaab22d98.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_f463e525210baa7dc2443113f3ffa42f = L.marker(
+                [44.4990273, 11.3553151],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_10e27cd07bac31b8c8df0726fb147080 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b328d55f16905e5a02b1333a0182d9b9 = $(`<div id="html_b328d55f16905e5a02b1333a0182d9b9" style="width: 100.0%; height: 100.0%;">Via Irnerio 48 (Bologna)   location: Atrio Ingresso</div>`)[0];
+                popup_10e27cd07bac31b8c8df0726fb147080.setContent(html_b328d55f16905e5a02b1333a0182d9b9);
+            
+        
+
+        marker_f463e525210baa7dc2443113f3ffa42f.bindPopup(popup_10e27cd07bac31b8c8df0726fb147080)
+        ;
+
+        
+    
+    
+            marker_f463e525210baa7dc2443113f3ffa42f.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_fb867566bdc320a2b0c0e6720012a0cb = L.marker(
+                [44.5009973, 11.3567012],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_d5bb67ed82142f7c1109fdec9bdc2bef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_795886ff3abc080bd643b5b405301a05 = $(`<div id="html_795886ff3abc080bd643b5b405301a05" style="width: 100.0%; height: 100.0%;">Via Ranzani 1 (Bologna)   location: Corridoio</div>`)[0];
+                popup_d5bb67ed82142f7c1109fdec9bdc2bef.setContent(html_795886ff3abc080bd643b5b405301a05);
+            
+        
+
+        marker_fb867566bdc320a2b0c0e6720012a0cb.bindPopup(popup_d5bb67ed82142f7c1109fdec9bdc2bef)
+        ;
+
+        
+    
+    
+            marker_fb867566bdc320a2b0c0e6720012a0cb.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_8837bd31e81a5e9bf1f55f98d801ddd9 = L.marker(
+                [44.5016769, 11.3586029],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_084c28cebc606183d9745871804017c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fcbca810dcc39e0201e588d4ee4347ba = $(`<div id="html_fcbca810dcc39e0201e588d4ee4347ba" style="width: 100.0%; height: 100.0%;">Via Ranzani 14 (Bologna)   location: Area ristoro</div>`)[0];
+                popup_084c28cebc606183d9745871804017c7.setContent(html_fcbca810dcc39e0201e588d4ee4347ba);
+            
+        
+
+        marker_8837bd31e81a5e9bf1f55f98d801ddd9.bindPopup(popup_084c28cebc606183d9745871804017c7)
+        ;
+
+        
+    
+    
+            marker_8837bd31e81a5e9bf1f55f98d801ddd9.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_11a0d53ea986739be4d7eabb0aa28e57 = L.marker(
+                [44.5016769, 11.3586029],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_19fc9a791420c3d7a9f08eb79f0496fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_80bddd1f5c1c9b1e59c73af957429ccc = $(`<div id="html_80bddd1f5c1c9b1e59c73af957429ccc" style="width: 100.0%; height: 100.0%;">Via Ranzani 14 (Bologna)   location: Area ristoro</div>`)[0];
+                popup_19fc9a791420c3d7a9f08eb79f0496fa.setContent(html_80bddd1f5c1c9b1e59c73af957429ccc);
+            
+        
+
+        marker_11a0d53ea986739be4d7eabb0aa28e57.bindPopup(popup_19fc9a791420c3d7a9f08eb79f0496fa)
+        ;
+
+        
+    
+    
+            marker_11a0d53ea986739be4d7eabb0aa28e57.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_bfeb8ffe45d73f0e30d4fc1e0b1802b3 = L.marker(
+                [44.4989329, 11.3587285],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_e144a3832ea694be07a9d10ae15f3bf6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c96ac14b037ac3bc8283ec56a8f8246d = $(`<div id="html_c96ac14b037ac3bc8283ec56a8f8246d" style="width: 100.0%; height: 100.0%;">Via San Donato 19/2 (Bologna)   location: Corridoio</div>`)[0];
+                popup_e144a3832ea694be07a9d10ae15f3bf6.setContent(html_c96ac14b037ac3bc8283ec56a8f8246d);
+            
+        
+
+        marker_bfeb8ffe45d73f0e30d4fc1e0b1802b3.bindPopup(popup_e144a3832ea694be07a9d10ae15f3bf6)
+        ;
+
+        
+    
+    
+            marker_bfeb8ffe45d73f0e30d4fc1e0b1802b3.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_fd8b254b946c4b5904da790b4c87dbd0 = L.marker(
+                [44.4996179, 11.3558653],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_93aaf03d18f1c5a60c592a9d90a8e495 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89b1499a539a3c8fe895083e8f7fcda8 = $(`<div id="html_89b1499a539a3c8fe895083e8f7fcda8" style="width: 100.0%; height: 100.0%;">Viale Berti Pichat 5 (Bologna)   location: Atrio pt</div>`)[0];
+                popup_93aaf03d18f1c5a60c592a9d90a8e495.setContent(html_89b1499a539a3c8fe895083e8f7fcda8);
+            
+        
+
+        marker_fd8b254b946c4b5904da790b4c87dbd0.bindPopup(popup_93aaf03d18f1c5a60c592a9d90a8e495)
+        ;
+
+        
+    
+    
+            marker_fd8b254b946c4b5904da790b4c87dbd0.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_9c9ebde50dad5194b040bffd0a353e6b = L.marker(
+                [44.5005186, 11.356846],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_6ab70ca7eb2e80ffc9130f443375e02e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e24965690f061f7c43fa25c38a732b32 = $(`<div id="html_e24965690f061f7c43fa25c38a732b32" style="width: 100.0%; height: 100.0%;">Viale Berti Pichat 6/2 (Bologna)   location: Interrato</div>`)[0];
+                popup_6ab70ca7eb2e80ffc9130f443375e02e.setContent(html_e24965690f061f7c43fa25c38a732b32);
+            
+        
+
+        marker_9c9ebde50dad5194b040bffd0a353e6b.bindPopup(popup_6ab70ca7eb2e80ffc9130f443375e02e)
+        ;
+
+        
+    
+    
+            marker_9c9ebde50dad5194b040bffd0a353e6b.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_95ff2eb1e17c8f48e41f2fdcf32b62f1 = L.marker(
+                [44.5005186, 11.356846],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_7e6e445bcfff855b517d5fc8bcca8988 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ef3528a99e8d866c37275d02b8a6f4e9 = $(`<div id="html_ef3528a99e8d866c37275d02b8a6f4e9" style="width: 100.0%; height: 100.0%;">Viale Berti Pichat 6/2 (Bologna)   location: Secondo piano</div>`)[0];
+                popup_7e6e445bcfff855b517d5fc8bcca8988.setContent(html_ef3528a99e8d866c37275d02b8a6f4e9);
+            
+        
+
+        marker_95ff2eb1e17c8f48e41f2fdcf32b62f1.bindPopup(popup_7e6e445bcfff855b517d5fc8bcca8988)
+        ;
+
+        
+    
+    
+            marker_95ff2eb1e17c8f48e41f2fdcf32b62f1.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_97e162b04228f7ad1897083f53057f30 = L.marker(
+                [44.2175003, 12.0506144],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_909a6139525e5ab0af6e09e67ac59922 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a750637b3efba98753aaa77489045ae2 = $(`<div id="html_a750637b3efba98753aaa77489045ae2" style="width: 100.0%; height: 100.0%;">Piazzale della Vittoria 15 (Forli)   location: Sala ristoro n.10 - T13000 50°F B58A</div>`)[0];
+                popup_909a6139525e5ab0af6e09e67ac59922.setContent(html_a750637b3efba98753aaa77489045ae2);
+            
+        
+
+        marker_97e162b04228f7ad1897083f53057f30.bindPopup(popup_909a6139525e5ab0af6e09e67ac59922)
+        ;
+
+        
+    
+    
+            marker_97e162b04228f7ad1897083f53057f30.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_f30c3b68ed377b3eca9ad466ee1cc30f = L.marker(
+                [43.8357273, 11.9604695],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_b7a38b1a4403ca45b80e35561a00e155 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f57af5f83e82979b14f57e0ce74e410f = $(`<div id="html_f57af5f83e82979b14f57e0ce74e410f" style="width: 100.0%; height: 100.0%;">Via Filippo Corridoni 20 (Forli)   location: Nuova Aula Magna 8</div>`)[0];
+                popup_b7a38b1a4403ca45b80e35561a00e155.setContent(html_f57af5f83e82979b14f57e0ce74e410f);
+            
+        
+
+        marker_f30c3b68ed377b3eca9ad466ee1cc30f.bindPopup(popup_b7a38b1a4403ca45b80e35561a00e155)
+        ;
+
+        
+    
+    
+            marker_f30c3b68ed377b3eca9ad466ee1cc30f.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_da79c0987732908cf4c4758954e0452a = L.marker(
+                [44.2001147, 12.0632168],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_26068dd85b7599a59305605a08937728 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_47da1bdf8588c9e2422ae3400edfae48 = $(`<div id="html_47da1bdf8588c9e2422ae3400edfae48" style="width: 100.0%; height: 100.0%;">Via Fontanelle 40 (Forli)   location: ingresso</div>`)[0];
+                popup_26068dd85b7599a59305605a08937728.setContent(html_47da1bdf8588c9e2422ae3400edfae48);
+            
+        
+
+        marker_da79c0987732908cf4c4758954e0452a.bindPopup(popup_26068dd85b7599a59305605a08937728)
+        ;
+
+        
+    
+    
+            marker_da79c0987732908cf4c4758954e0452a.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_4fb6add40d21c0da64fe1674c697e182 = L.marker(
+                [44.21975, 12.0433623],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_4a0e96d953782142da58ff28dfecb774 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd8b8514d632f55a15dccc5bf5db9fc2 = $(`<div id="html_cd8b8514d632f55a15dccc5bf5db9fc2" style="width: 100.0%; height: 100.0%;">Via San Pellegrino Laziosi 13 (Forli)   location: Corrdionio n.5 T13000 50°F B58A - biblioteca ruffilli</div>`)[0];
+                popup_4a0e96d953782142da58ff28dfecb774.setContent(html_cd8b8514d632f55a15dccc5bf5db9fc2);
+            
+        
+
+        marker_4fb6add40d21c0da64fe1674c697e182.bindPopup(popup_4a0e96d953782142da58ff28dfecb774)
+        ;
+
+        
+    
+    
+            marker_4fb6add40d21c0da64fe1674c697e182.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_bb2a55aead53867b7f950b719907dc28 = L.marker(
+                [44.2006944, 12.0637076],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_36aa8983f8dd2365b21b489de01155ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6dd9ed9adf7192099cc4dbafd01e144 = $(`<div id="html_f6dd9ed9adf7192099cc4dbafd01e144" style="width: 100.0%; height: 100.0%;">Via Montaspro, 97 (Forli)   location: nuova sala pausa</div>`)[0];
+                popup_36aa8983f8dd2365b21b489de01155ce.setContent(html_f6dd9ed9adf7192099cc4dbafd01e144);
+            
+        
+
+        marker_bb2a55aead53867b7f950b719907dc28.bindPopup(popup_36aa8983f8dd2365b21b489de01155ce)
+        ;
+
+        
+    
+    
+            marker_bb2a55aead53867b7f950b719907dc28.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ccd58bc9f3e0e0e9f094ee0d99e8a45d = L.marker(
+                [44.2191191, 12.0425887],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_bc14589c342f2a4566cea232e4147ce9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ca27b5dc97ecebe57ab63317120a5e3 = $(`<div id="html_0ca27b5dc97ecebe57ab63317120a5e3" style="width: 100.0%; height: 100.0%;">Piazzale Solieri,1 (Forli)   location: nan</div>`)[0];
+                popup_bc14589c342f2a4566cea232e4147ce9.setContent(html_0ca27b5dc97ecebe57ab63317120a5e3);
+            
+        
+
+        marker_ccd58bc9f3e0e0e9f094ee0d99e8a45d.bindPopup(popup_bc14589c342f2a4566cea232e4147ce9)
+        ;
+
+        
+    
+    
+            marker_ccd58bc9f3e0e0e9f094ee0d99e8a45d.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_320420681b58541590e3011fb1ce7415 = L.marker(
+                [44.2187849, 12.0418927],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_98c381547eb09994f29e66eb850c8087 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_469b439bbdb5bf80668041e1a0b31248 = $(`<div id="html_469b439bbdb5bf80668041e1a0b31248" style="width: 100.0%; height: 100.0%;">Via Giacomo della Torre,3 (Forli)   location: Ingresso</div>`)[0];
+                popup_98c381547eb09994f29e66eb850c8087.setContent(html_469b439bbdb5bf80668041e1a0b31248);
+            
+        
+
+        marker_320420681b58541590e3011fb1ce7415.bindPopup(popup_98c381547eb09994f29e66eb850c8087)
+        ;
+
+        
+    
+    
+            marker_320420681b58541590e3011fb1ce7415.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_2d6db2e8405e2cf93b5b3fae3710fd26 = L.marker(
+                [44.2187849, 12.0418927],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_724142f1ff1d2ca81c5898d54475e7fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b5cc90c3074486464822ed7865e6cf0 = $(`<div id="html_4b5cc90c3074486464822ed7865e6cf0" style="width: 100.0%; height: 100.0%;">Via Giacomo della Torre,3 (Forli)   location: Ingresso</div>`)[0];
+                popup_724142f1ff1d2ca81c5898d54475e7fb.setContent(html_4b5cc90c3074486464822ed7865e6cf0);
+            
+        
+
+        marker_2d6db2e8405e2cf93b5b3fae3710fd26.bindPopup(popup_724142f1ff1d2ca81c5898d54475e7fb)
+        ;
+
+        
+    
+    
+            marker_2d6db2e8405e2cf93b5b3fae3710fd26.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_995aad67f60df35131072c14e4882288 = L.marker(
+                [44.3539208, 11.7056469],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_96eabfb5ca72f911e9090cfad1f8ad5e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd0a74243e3d6b0a0b9278f6970a161e = $(`<div id="html_fd0a74243e3d6b0a0b9278f6970a161e" style="width: 100.0%; height: 100.0%;">Piazzale Giovanni Bande Nere 11 (Imola)   location: Sala ristoro 320 4365494 X FARSI APRIRE</div>`)[0];
+                popup_96eabfb5ca72f911e9090cfad1f8ad5e.setContent(html_fd0a74243e3d6b0a0b9278f6970a161e);
+            
+        
+
+        marker_995aad67f60df35131072c14e4882288.bindPopup(popup_96eabfb5ca72f911e9090cfad1f8ad5e)
+        ;
+
+        
+    
+    
+            marker_995aad67f60df35131072c14e4882288.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_b634fd5f0fbcb10c03981c01e77566ee = L.marker(
+                [44.3529465, 11.7112491],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_3e7788e2bac7be44660e564ae4d8e5ea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_75fd9a57f8df27c117739fb96d3ccbe3 = $(`<div id="html_75fd9a57f8df27c117739fb96d3ccbe3" style="width: 100.0%; height: 100.0%;">Via Garibaldi 24 (Imola)   location: Atrio Aule Corsi</div>`)[0];
+                popup_3e7788e2bac7be44660e564ae4d8e5ea.setContent(html_75fd9a57f8df27c117739fb96d3ccbe3);
+            
+        
+
+        marker_b634fd5f0fbcb10c03981c01e77566ee.bindPopup(popup_3e7788e2bac7be44660e564ae4d8e5ea)
+        ;
+
+        
+    
+    
+            marker_b634fd5f0fbcb10c03981c01e77566ee.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_da93a50f9f605b8ed6c5f51890c2b631 = L.marker(
+                [44.5169957, 11.3388098],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_32af8eeaa1e25d9983cd19fd5c4628d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ea1554fba2bdb69d5bd335b6446059b = $(`<div id="html_2ea1554fba2bdb69d5bd335b6446059b" style="width: 100.0%; height: 100.0%;">Via Beverara 123 (Bologna)   location: piano terra</div>`)[0];
+                popup_32af8eeaa1e25d9983cd19fd5c4628d2.setContent(html_2ea1554fba2bdb69d5bd335b6446059b);
+            
+        
+
+        marker_da93a50f9f605b8ed6c5f51890c2b631.bindPopup(popup_32af8eeaa1e25d9983cd19fd5c4628d2)
+        ;
+
+        
+    
+    
+            marker_da93a50f9f605b8ed6c5f51890c2b631.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_7fbc04215404b0bdf043f8b73fb4e922 = L.marker(
+                [44.5226826, 11.3345377],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_5b6fbc57d45a48f9b73f8c05bddcbf50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4581e19b4e96fe9fc8d85157bf0ed8a = $(`<div id="html_a4581e19b4e96fe9fc8d85157bf0ed8a" style="width: 100.0%; height: 100.0%;">Via Beverara 123/1 (Bologna)   location: aule PT</div>`)[0];
+                popup_5b6fbc57d45a48f9b73f8c05bddcbf50.setContent(html_a4581e19b4e96fe9fc8d85157bf0ed8a);
+            
+        
+
+        marker_7fbc04215404b0bdf043f8b73fb4e922.bindPopup(popup_5b6fbc57d45a48f9b73f8c05bddcbf50)
+        ;
+
+        
+    
+    
+            marker_7fbc04215404b0bdf043f8b73fb4e922.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_51b511c14a25af2af26614f7d0c77a32 = L.marker(
+                [44.5226826, 11.3345377],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_a261c959a5990d2af60c1842c840de5a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fcf5a36a71d107dba8ed01f7978b084e = $(`<div id="html_fcf5a36a71d107dba8ed01f7978b084e" style="width: 100.0%; height: 100.0%;">Via Beverara 123/1 (Bologna)   location: Sala Ristoro secondo piano</div>`)[0];
+                popup_a261c959a5990d2af60c1842c840de5a.setContent(html_fcf5a36a71d107dba8ed01f7978b084e);
+            
+        
+
+        marker_51b511c14a25af2af26614f7d0c77a32.bindPopup(popup_a261c959a5990d2af60c1842c840de5a)
+        ;
+
+        
+    
+    
+            marker_51b511c14a25af2af26614f7d0c77a32.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_27e0ef4d70900a4abc02ae3333214995 = L.marker(
+                [44.5226826, 11.3345377],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_f2e2b60849e302028f5f7c66565532da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a24e8c180530390a42f93143751ffba6 = $(`<div id="html_a24e8c180530390a42f93143751ffba6" style="width: 100.0%; height: 100.0%;">Via Beverara 123/1 (Bologna)   location: Atrio Piano Terra</div>`)[0];
+                popup_f2e2b60849e302028f5f7c66565532da.setContent(html_a24e8c180530390a42f93143751ffba6);
+            
+        
+
+        marker_27e0ef4d70900a4abc02ae3333214995.bindPopup(popup_f2e2b60849e302028f5f7c66565532da)
+        ;
+
+        
+    
+    
+            marker_27e0ef4d70900a4abc02ae3333214995.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_201058facbb82c7db7c75fc8553d8fd8 = L.marker(
+                [44.5210273, 11.3370383],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_ddfc217f97f9f4882082484579371e88 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3dd90c65d5e329dcbf161b63e8b0dde6 = $(`<div id="html_3dd90c65d5e329dcbf161b63e8b0dde6" style="width: 100.0%; height: 100.0%;">Via Gobetti 85 (Bologna)   location: UE4 Aule PT</div>`)[0];
+                popup_ddfc217f97f9f4882082484579371e88.setContent(html_3dd90c65d5e329dcbf161b63e8b0dde6);
+            
+        
+
+        marker_201058facbb82c7db7c75fc8553d8fd8.bindPopup(popup_ddfc217f97f9f4882082484579371e88)
+        ;
+
+        
+    
+    
+            marker_201058facbb82c7db7c75fc8553d8fd8.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_fc56f9750979bae6be190ef6a500dd96 = L.marker(
+                [44.5206671, 11.336259],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_f9619af9a9488d3f2e1710110bcc05ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8a617ce3f6ba9f06a229e2e8cb69ae4 = $(`<div id="html_b8a617ce3f6ba9f06a229e2e8cb69ae4" style="width: 100.0%; height: 100.0%;">Via Gobetti 87 (Bologna)   location: UE5 P2</div>`)[0];
+                popup_f9619af9a9488d3f2e1710110bcc05ed.setContent(html_b8a617ce3f6ba9f06a229e2e8cb69ae4);
+            
+        
+
+        marker_fc56f9750979bae6be190ef6a500dd96.bindPopup(popup_f9619af9a9488d3f2e1710110bcc05ed)
+        ;
+
+        
+    
+    
+            marker_fc56f9750979bae6be190ef6a500dd96.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_7af582600ed3b25080ae0bcbc6dd6195 = L.marker(
+                [44.52161, 11.3363869],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_f872d6ccc6ef8278dc859993566280d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_61d998f2288ee7f93dd895dc91366ef7 = $(`<div id="html_61d998f2288ee7f93dd895dc91366ef7" style="width: 100.0%; height: 100.0%;">Via Gobetti 93/2 (Bologna)   location: aule PT</div>`)[0];
+                popup_f872d6ccc6ef8278dc859993566280d9.setContent(html_61d998f2288ee7f93dd895dc91366ef7);
+            
+        
+
+        marker_7af582600ed3b25080ae0bcbc6dd6195.bindPopup(popup_f872d6ccc6ef8278dc859993566280d9)
+        ;
+
+        
+    
+    
+            marker_7af582600ed3b25080ae0bcbc6dd6195.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_8016a8312df96a08a5d13387ac565ab5 = L.marker(
+                [44.5022227, 11.3350676],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_54471177d75046fef7931252357dbe17 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_088315721eabed325b476bb5597260a7 = $(`<div id="html_088315721eabed325b476bb5597260a7" style="width: 100.0%; height: 100.0%;">Piazzetta Pasolini 5/b (Bologna)   location: Ingresso</div>`)[0];
+                popup_54471177d75046fef7931252357dbe17.setContent(html_088315721eabed325b476bb5597260a7);
+            
+        
+
+        marker_8016a8312df96a08a5d13387ac565ab5.bindPopup(popup_54471177d75046fef7931252357dbe17)
+        ;
+
+        
+    
+    
+            marker_8016a8312df96a08a5d13387ac565ab5.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_bfba707d6cb0e2d89855a34d499fe079 = L.marker(
+                [44.5009189, 11.3375454],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_df1d8429ebaed151f19c5e0d14180544 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d7f9f71c047bf589c5a86bfc660adfa5 = $(`<div id="html_d7f9f71c047bf589c5a86bfc660adfa5" style="width: 100.0%; height: 100.0%;">Via Azzo Gardino 23 (Bologna)   location: 1° p.</div>`)[0];
+                popup_df1d8429ebaed151f19c5e0d14180544.setContent(html_d7f9f71c047bf589c5a86bfc660adfa5);
+            
+        
+
+        marker_bfba707d6cb0e2d89855a34d499fe079.bindPopup(popup_df1d8429ebaed151f19c5e0d14180544)
+        ;
+
+        
+    
+    
+            marker_bfba707d6cb0e2d89855a34d499fe079.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_97fe5602c18a3c2c53797d6f20fce04f = L.marker(
+                [44.5009189, 11.3375454],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_a1f34d829dc4af218bd12e08c5077bcb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b04ffb7d84814a94066948c577bddd16 = $(`<div id="html_b04ffb7d84814a94066948c577bddd16" style="width: 100.0%; height: 100.0%;">Via Azzo Gardino 23 (Bologna)   location: Pt</div>`)[0];
+                popup_a1f34d829dc4af218bd12e08c5077bcb.setContent(html_b04ffb7d84814a94066948c577bddd16);
+            
+        
+
+        marker_97fe5602c18a3c2c53797d6f20fce04f.bindPopup(popup_a1f34d829dc4af218bd12e08c5077bcb)
+        ;
+
+        
+    
+    
+            marker_97fe5602c18a3c2c53797d6f20fce04f.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_b22dbc05edffa86ae89f10fa1c68165a = L.marker(
+                [44.5010203, 11.3370122],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_a523e71d38b52f61735c3cce70d625c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab839d984e007171d701426a827159fc = $(`<div id="html_ab839d984e007171d701426a827159fc" style="width: 100.0%; height: 100.0%;">Via Azzo Gardino 33 (Bologna)   location: Area ristoro primo piano</div>`)[0];
+                popup_a523e71d38b52f61735c3cce70d625c7.setContent(html_ab839d984e007171d701426a827159fc);
+            
+        
+
+        marker_b22dbc05edffa86ae89f10fa1c68165a.bindPopup(popup_a523e71d38b52f61735c3cce70d625c7)
+        ;
+
+        
+    
+    
+            marker_b22dbc05edffa86ae89f10fa1c68165a.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_357328e1af9f7c1bd232cca4e74c539d = L.marker(
+                [44.5010203, 11.3370122],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_01ad02456f341f2095a306440787a81a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e160f67ed0b67534febd4c549daf8bf = $(`<div id="html_3e160f67ed0b67534febd4c549daf8bf" style="width: 100.0%; height: 100.0%;">Via Azzo Gardino 33 (Bologna)   location: Area Ristoro pt</div>`)[0];
+                popup_01ad02456f341f2095a306440787a81a.setContent(html_3e160f67ed0b67534febd4c549daf8bf);
+            
+        
+
+        marker_357328e1af9f7c1bd232cca4e74c539d.bindPopup(popup_01ad02456f341f2095a306440787a81a)
+        ;
+
+        
+    
+    
+            marker_357328e1af9f7c1bd232cca4e74c539d.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_58175eab04c1c7b3c6b9b6611220d681 = L.marker(
+                [44.4913567, 11.3390113],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_04330a9b4f5bd049d4adae90fec604f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db01e67797efa606400e97957b695cf5 = $(`<div id="html_db01e67797efa606400e97957b695cf5" style="width: 100.0%; height: 100.0%;">Via Barberia 4 (Bologna)   location: Area ristoro pt</div>`)[0];
+                popup_04330a9b4f5bd049d4adae90fec604f8.setContent(html_db01e67797efa606400e97957b695cf5);
+            
+        
+
+        marker_58175eab04c1c7b3c6b9b6611220d681.bindPopup(popup_04330a9b4f5bd049d4adae90fec604f8)
+        ;
+
+        
+    
+    
+            marker_58175eab04c1c7b3c6b9b6611220d681.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_e5f14ca7827803eb7c45745e383a1e56 = L.marker(
+                [44.5000075, 11.3475438],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_db634eb0fbd2e55740c53926387994b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ce2659a1d06304cbe97f1f0982d690d5 = $(`<div id="html_ce2659a1d06304cbe97f1f0982d690d5" style="width: 100.0%; height: 100.0%;">Via Capo di Lucca 34 (Bologna)   location: Sala ristoro primo piano</div>`)[0];
+                popup_db634eb0fbd2e55740c53926387994b7.setContent(html_ce2659a1d06304cbe97f1f0982d690d5);
+            
+        
+
+        marker_e5f14ca7827803eb7c45745e383a1e56.bindPopup(popup_db634eb0fbd2e55740c53926387994b7)
+        ;
+
+        
+    
+    
+            marker_e5f14ca7827803eb7c45745e383a1e56.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ce1ef57391a382ef88b891ca8e24f519 = L.marker(
+                [44.4972282, 11.3418998],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_21ed984e55f81c17e986d2a701dfa223 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea27ff4e15917648cdad05e5bbe2828e = $(`<div id="html_ea27ff4e15917648cdad05e5bbe2828e" style="width: 100.0%; height: 100.0%;">Via Galliera 3 (Bologna)   location: Atrio ingresso 3° piano</div>`)[0];
+                popup_21ed984e55f81c17e986d2a701dfa223.setContent(html_ea27ff4e15917648cdad05e5bbe2828e);
+            
+        
+
+        marker_ce1ef57391a382ef88b891ca8e24f519.bindPopup(popup_21ed984e55f81c17e986d2a701dfa223)
+        ;
+
+        
+    
+    
+            marker_ce1ef57391a382ef88b891ca8e24f519.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_918fb1e5ed9d6e8e050de371f4c96210 = L.marker(
+                [44.4962436, 11.3486851],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_8532653662bbb22a0953960dc59cf4fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4fb5c32fb6aa035eddb9026538f47ae4 = $(`<div id="html_4fb5c32fb6aa035eddb9026538f47ae4" style="width: 100.0%; height: 100.0%;">Via Marsala 49 (Bologna)   location: Terzo piano area ristoro</div>`)[0];
+                popup_8532653662bbb22a0953960dc59cf4fb.setContent(html_4fb5c32fb6aa035eddb9026538f47ae4);
+            
+        
+
+        marker_918fb1e5ed9d6e8e050de371f4c96210.bindPopup(popup_8532653662bbb22a0953960dc59cf4fb)
+        ;
+
+        
+    
+    
+            marker_918fb1e5ed9d6e8e050de371f4c96210.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0b33978d5eae10c3d17009b30d9cec75 = L.marker(
+                [44.4902258, 11.336642],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_26ab2bfdedd5ea97de983fb7e3ad5ed4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d3c3c88296fbdb5238a57a67b38523f = $(`<div id="html_6d3c3c88296fbdb5238a57a67b38523f" style="width: 100.0%; height: 100.0%;">Via Saragozza 8 (Bologna)   location: Area ristoro</div>`)[0];
+                popup_26ab2bfdedd5ea97de983fb7e3ad5ed4.setContent(html_6d3c3c88296fbdb5238a57a67b38523f);
+            
+        
+
+        marker_0b33978d5eae10c3d17009b30d9cec75.bindPopup(popup_26ab2bfdedd5ea97de983fb7e3ad5ed4)
+        ;
+
+        
+    
+    
+            marker_0b33978d5eae10c3d17009b30d9cec75.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_9678e3f4e3c7130594355bbc5897751b = L.marker(
+                [44.4920126, 11.3302471],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_86510027655554bbf9da54b63835aa05 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee235f87f03caea9d41b926521a68fa4 = $(`<div id="html_ee235f87f03caea9d41b926521a68fa4" style="width: 100.0%; height: 100.0%;">Via Ugo Foscolo 7 (Bologna)   location: Area Ristoro PT</div>`)[0];
+                popup_86510027655554bbf9da54b63835aa05.setContent(html_ee235f87f03caea9d41b926521a68fa4);
+            
+        
+
+        marker_9678e3f4e3c7130594355bbc5897751b.bindPopup(popup_86510027655554bbf9da54b63835aa05)
+        ;
+
+        
+    
+    
+            marker_9678e3f4e3c7130594355bbc5897751b.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a32fbc78de5785ba58dd2b423b66c2a8 = L.marker(
+                [44.4920126, 11.3302471],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_4ace1378d91a400a2cac9bc5d328a054 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5de86ebbf5c6a14141b2eac05e642826 = $(`<div id="html_5de86ebbf5c6a14141b2eac05e642826" style="width: 100.0%; height: 100.0%;">Via Ugo Foscolo 7 (Bologna)   location: Primo piano blocco nord sala ristoro</div>`)[0];
+                popup_4ace1378d91a400a2cac9bc5d328a054.setContent(html_5de86ebbf5c6a14141b2eac05e642826);
+            
+        
+
+        marker_a32fbc78de5785ba58dd2b423b66c2a8.bindPopup(popup_4ace1378d91a400a2cac9bc5d328a054)
+        ;
+
+        
+    
+    
+            marker_a32fbc78de5785ba58dd2b423b66c2a8.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_2567db28dcc985144a75a539a3b7ea71 = L.marker(
+                [44.4956977, 11.3490225],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_d0faac628ca8f2df6816537a0df157c2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d5237062653e83f689243cb54e2fd453 = $(`<div id="html_d5237062653e83f689243cb54e2fd453" style="width: 100.0%; height: 100.0%;">Via Zamboni 22 (Bologna)   location: Area ristoro</div>`)[0];
+                popup_d0faac628ca8f2df6816537a0df157c2.setContent(html_d5237062653e83f689243cb54e2fd453);
+            
+        
+
+        marker_2567db28dcc985144a75a539a3b7ea71.bindPopup(popup_d0faac628ca8f2df6816537a0df157c2)
+        ;
+
+        
+    
+    
+            marker_2567db28dcc985144a75a539a3b7ea71.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_4c14e122e99c1f28a9e6664bbb2f0b2a = L.marker(
+                [44.4925078, 11.3294831],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_c7485660f9ee7b8c10a2cac0be2fa9e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aec7efe7fae0ee1b4c0e40203344446b = $(`<div id="html_aec7efe7fae0ee1b4c0e40203344446b" style="width: 100.0%; height: 100.0%;">Viale Carlo Pepoli 3/2 (Bologna)   location: Corridoio</div>`)[0];
+                popup_c7485660f9ee7b8c10a2cac0be2fa9e5.setContent(html_aec7efe7fae0ee1b4c0e40203344446b);
+            
+        
+
+        marker_4c14e122e99c1f28a9e6664bbb2f0b2a.bindPopup(popup_c7485660f9ee7b8c10a2cac0be2fa9e5)
+        ;
+
+        
+    
+    
+            marker_4c14e122e99c1f28a9e6664bbb2f0b2a.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_c0850b048db24b6721ce11f524113d60 = L.marker(
+                [44.4351878, 11.4853494],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_29ec6d4d95bdc558c7cf6b70ff01ca83 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6971866affa876c7361609481f2730df = $(`<div id="html_6971866affa876c7361609481f2730df" style="width: 100.0%; height: 100.0%;">Via Tolara di Sopra 50 (Ozzano Dell'Emilia)   location: Ingresso laterale palazzina principale</div>`)[0];
+                popup_29ec6d4d95bdc558c7cf6b70ff01ca83.setContent(html_6971866affa876c7361609481f2730df);
+            
+        
+
+        marker_c0850b048db24b6721ce11f524113d60.bindPopup(popup_29ec6d4d95bdc558c7cf6b70ff01ca83)
+        ;
+
+        
+    
+    
+            marker_c0850b048db24b6721ce11f524113d60.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_492eb6aa52168f82b4e7ea6677232220 = L.marker(
+                [44.4351878, 11.4853494],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_a42fa0a6045bcf45e73d08795ba3de89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d13d1a6e469a17e9946862f3349fb01 = $(`<div id="html_3d13d1a6e469a17e9946862f3349fb01" style="width: 100.0%; height: 100.0%;">Via Tolara di Sopra 50 (Ozzano Dell'Emilia)   location: Atrio anatomia</div>`)[0];
+                popup_a42fa0a6045bcf45e73d08795ba3de89.setContent(html_3d13d1a6e469a17e9946862f3349fb01);
+            
+        
+
+        marker_492eb6aa52168f82b4e7ea6677232220.bindPopup(popup_a42fa0a6045bcf45e73d08795ba3de89)
+        ;
+
+        
+    
+    
+            marker_492eb6aa52168f82b4e7ea6677232220.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ddc703e9c6c57f9ce6560982f28eefb3 = L.marker(
+                [44.4351878, 11.4853494],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_ebdfcb01d13b63e6e9411097931f6ca3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d06ef2690a50d8ddedebef998bc4502e = $(`<div id="html_d06ef2690a50d8ddedebef998bc4502e" style="width: 100.0%; height: 100.0%;">Via Tolara di Sopra 50 (Ozzano Dell'Emilia)   location: Corridoio 1° p.</div>`)[0];
+                popup_ebdfcb01d13b63e6e9411097931f6ca3.setContent(html_d06ef2690a50d8ddedebef998bc4502e);
+            
+        
+
+        marker_ddc703e9c6c57f9ce6560982f28eefb3.bindPopup(popup_ebdfcb01d13b63e6e9411097931f6ca3)
+        ;
+
+        
+    
+    
+            marker_ddc703e9c6c57f9ce6560982f28eefb3.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_06f5c0f4727593d311ce7cd40b65e54f = L.marker(
+                [44.4959724, 11.3526783],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_7a6f2df60efdc50c533dd3abd803d785 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7ce3f582b5b573ea92b4b2c527ea9a5 = $(`<div id="html_e7ce3f582b5b573ea92b4b2c527ea9a5" style="width: 100.0%; height: 100.0%;">Largo Trombetti 4 (Bologna)   location: 4° p. Ingresso</div>`)[0];
+                popup_7a6f2df60efdc50c533dd3abd803d785.setContent(html_e7ce3f582b5b573ea92b4b2c527ea9a5);
+            
+        
+
+        marker_06f5c0f4727593d311ce7cd40b65e54f.bindPopup(popup_7a6f2df60efdc50c533dd3abd803d785)
+        ;
+
+        
+    
+    
+            marker_06f5c0f4727593d311ce7cd40b65e54f.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_343e94e955d22800f06a3188a6ce1622 = L.marker(
+                [44.4960519, 11.3507111],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_33afa367fdeece7540c282e1e4c8d795 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11f71ac119ad6eaf34cda2cd7e9a9cc2 = $(`<div id="html_11f71ac119ad6eaf34cda2cd7e9a9cc2" style="width: 100.0%; height: 100.0%;">Piazza Verdi 3 (Bologna)   location: 1° p. sala ristoro 3° piano</div>`)[0];
+                popup_33afa367fdeece7540c282e1e4c8d795.setContent(html_11f71ac119ad6eaf34cda2cd7e9a9cc2);
+            
+        
+
+        marker_343e94e955d22800f06a3188a6ce1622.bindPopup(popup_33afa367fdeece7540c282e1e4c8d795)
+        ;
+
+        
+    
+    
+            marker_343e94e955d22800f06a3188a6ce1622.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_fa1c04037258700648183434333108d2 = L.marker(
+                [44.4955958, 11.3527207],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_09867e9f7665dc3bff89bab4e4a7ccaf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b014210331a2da69d8a44ed8e88427f = $(`<div id="html_3b014210331a2da69d8a44ed8e88427f" style="width: 100.0%; height: 100.0%;">Via Acri 10 (Bologna)   location: Ingresso pt</div>`)[0];
+                popup_09867e9f7665dc3bff89bab4e4a7ccaf.setContent(html_3b014210331a2da69d8a44ed8e88427f);
+            
+        
+
+        marker_fa1c04037258700648183434333108d2.bindPopup(popup_09867e9f7665dc3bff89bab4e4a7ccaf)
+        ;
+
+        
+    
+    
+            marker_fa1c04037258700648183434333108d2.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_688d616adc190bbe5607e3c4ae4875ed = L.marker(
+                [44.4965361, 11.3541888],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_30439866279b22d7e4221a8bf9760869 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad379df314c0bc8f190f6a68a74ef9ed = $(`<div id="html_ad379df314c0bc8f190f6a68a74ef9ed" style="width: 100.0%; height: 100.0%;">Via Francesco Selmi 2 (Bologna)   location: Atrio ingresso</div>`)[0];
+                popup_30439866279b22d7e4221a8bf9760869.setContent(html_ad379df314c0bc8f190f6a68a74ef9ed);
+            
+        
+
+        marker_688d616adc190bbe5607e3c4ae4875ed.bindPopup(popup_30439866279b22d7e4221a8bf9760869)
+        ;
+
+        
+    
+    
+            marker_688d616adc190bbe5607e3c4ae4875ed.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_2633e52ed8b3ae4cf941e90480d86add = L.marker(
+                [44.4950838, 11.3516651],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_8462e873aa442c5ea4dd220863768bc1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b3e94c615194ee263b113327453063f = $(`<div id="html_5b3e94c615194ee263b113327453063f" style="width: 100.0%; height: 100.0%;">Via Giuseppe Petroni 13/B (Bologna)   location: Area Ristoro</div>`)[0];
+                popup_8462e873aa442c5ea4dd220863768bc1.setContent(html_5b3e94c615194ee263b113327453063f);
+            
+        
+
+        marker_2633e52ed8b3ae4cf941e90480d86add.bindPopup(popup_8462e873aa442c5ea4dd220863768bc1)
+        ;
+
+        
+    
+    
+            marker_2633e52ed8b3ae4cf941e90480d86add.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_2292f7ebe2a6857bd66a09720c008c02 = L.marker(
+                [44.4963825, 11.3512577],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_b8ea221ab40fa74b909221817aecb71a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2d7612b3d81dbcd5da612e6afdff4422 = $(`<div id="html_2d7612b3d81dbcd5da612e6afdff4422" style="width: 100.0%; height: 100.0%;">Via Zamboni 25 (Bologna)   location: 1° p.</div>`)[0];
+                popup_b8ea221ab40fa74b909221817aecb71a.setContent(html_2d7612b3d81dbcd5da612e6afdff4422);
+            
+        
+
+        marker_2292f7ebe2a6857bd66a09720c008c02.bindPopup(popup_b8ea221ab40fa74b909221817aecb71a)
+        ;
+
+        
+    
+    
+            marker_2292f7ebe2a6857bd66a09720c008c02.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d82871aa13deeb69e683b2614729f39a = L.marker(
+                [44.4965581, 11.3516488],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_bd08128d1491513323dc0862189ea84e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04e35887b71903a373da4fdf17305514 = $(`<div id="html_04e35887b71903a373da4fdf17305514" style="width: 100.0%; height: 100.0%;">Via Zamboni 27 (Bologna)   location: Sala Ristoro Piano Terra</div>`)[0];
+                popup_bd08128d1491513323dc0862189ea84e.setContent(html_04e35887b71903a373da4fdf17305514);
+            
+        
+
+        marker_d82871aa13deeb69e683b2614729f39a.bindPopup(popup_bd08128d1491513323dc0862189ea84e)
+        ;
+
+        
+    
+    
+            marker_d82871aa13deeb69e683b2614729f39a.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_3cc2952f22d5a57ed8a2d1a94bfc1e78 = L.marker(
+                [44.4965073, 11.3525506],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_8255e1c2f16cf7d80ef4dd1037aa11ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_074d4991a9db918c840c5f9cbcf256d9 = $(`<div id="html_074d4991a9db918c840c5f9cbcf256d9" style="width: 100.0%; height: 100.0%;">Via Zamboni 33 (Bologna)   location: Area ristoro primo piano</div>`)[0];
+                popup_8255e1c2f16cf7d80ef4dd1037aa11ed.setContent(html_074d4991a9db918c840c5f9cbcf256d9);
+            
+        
+
+        marker_3cc2952f22d5a57ed8a2d1a94bfc1e78.bindPopup(popup_8255e1c2f16cf7d80ef4dd1037aa11ed)
+        ;
+
+        
+    
+    
+            marker_3cc2952f22d5a57ed8a2d1a94bfc1e78.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_dff82bfaf57cb54f11ec841915072e13 = L.marker(
+                [44.4965073, 11.3525506],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_21e4067746fde1569687c283226cb03f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c907b0afa5ecf8ab983987d9817f14cd = $(`<div id="html_c907b0afa5ecf8ab983987d9817f14cd" style="width: 100.0%; height: 100.0%;">Via Zamboni 33 (Bologna)   location: Rettorato</div>`)[0];
+                popup_21e4067746fde1569687c283226cb03f.setContent(html_c907b0afa5ecf8ab983987d9817f14cd);
+            
+        
+
+        marker_dff82bfaf57cb54f11ec841915072e13.bindPopup(popup_21e4067746fde1569687c283226cb03f)
+        ;
+
+        
+    
+    
+            marker_dff82bfaf57cb54f11ec841915072e13.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_28cfa5c1ef659f1d27e9a2b0f591ae31 = L.marker(
+                [44.4965073, 11.3525506],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_159c1ab64a9819ff928c17f7193eac44 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec35593668edad7eadb550522bb39ddb = $(`<div id="html_ec35593668edad7eadb550522bb39ddb" style="width: 100.0%; height: 100.0%;">Via Zamboni 33 (Bologna)   location: Atrio Sportelli pt</div>`)[0];
+                popup_159c1ab64a9819ff928c17f7193eac44.setContent(html_ec35593668edad7eadb550522bb39ddb);
+            
+        
+
+        marker_28cfa5c1ef659f1d27e9a2b0f591ae31.bindPopup(popup_159c1ab64a9819ff928c17f7193eac44)
+        ;
+
+        
+    
+    
+            marker_28cfa5c1ef659f1d27e9a2b0f591ae31.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_72bd8fa0c2544ae6ee336ffe007c1f4f = L.marker(
+                [44.4970362, 11.3528858],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_b6125702e0234be955161da7be9b8319 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da31722f0c9b7360f34a869bb758c7f4 = $(`<div id="html_da31722f0c9b7360f34a869bb758c7f4" style="width: 100.0%; height: 100.0%;">Via Zamboni 35 (Bologna)   location: Sala ristoro</div>`)[0];
+                popup_b6125702e0234be955161da7be9b8319.setContent(html_da31722f0c9b7360f34a869bb758c7f4);
+            
+        
+
+        marker_72bd8fa0c2544ae6ee336ffe007c1f4f.bindPopup(popup_b6125702e0234be955161da7be9b8319)
+        ;
+
+        
+    
+    
+            marker_72bd8fa0c2544ae6ee336ffe007c1f4f.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5ba40f60b665762a984a2723296f48ab = L.marker(
+                [44.4127209, 12.2003205],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_74a95aa942eddb80c53d2ca3dbbc3c42 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba15e237edc4b56b1bfb8fb02bfcc615 = $(`<div id="html_ba15e237edc4b56b1bfb8fb02bfcc615" style="width: 100.0%; height: 100.0%;">Via Baccarini 27 (Ravenna)   location: Piano terra sala informazioni</div>`)[0];
+                popup_74a95aa942eddb80c53d2ca3dbbc3c42.setContent(html_ba15e237edc4b56b1bfb8fb02bfcc615);
+            
+        
+
+        marker_5ba40f60b665762a984a2723296f48ab.bindPopup(popup_74a95aa942eddb80c53d2ca3dbbc3c42)
+        ;
+
+        
+    
+    
+            marker_5ba40f60b665762a984a2723296f48ab.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_318992de2f238b283b4b23e633e131a0 = L.marker(
+                [44.4160063, 12.1953706],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_d15b25a835e89966ea3c0686ca6944ad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3c1e78190008656dfd392dbd1e8d6ecf = $(`<div id="html_3c1e78190008656dfd392dbd1e8d6ecf" style="width: 100.0%; height: 100.0%;">Via Guglielmo Oberdan 1 (Ravenna)   location: Atrio pt</div>`)[0];
+                popup_d15b25a835e89966ea3c0686ca6944ad.setContent(html_3c1e78190008656dfd392dbd1e8d6ecf);
+            
+        
+
+        marker_318992de2f238b283b4b23e633e131a0.bindPopup(popup_d15b25a835e89966ea3c0686ca6944ad)
+        ;
+
+        
+    
+    
+            marker_318992de2f238b283b4b23e633e131a0.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_15906e7e80e07538153942ad3da29692 = L.marker(
+                [44.4343786, 12.1954308],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_8aa73032711f6c859260c72991485af2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94372453c44b45f281fd5076a3b3ebf8 = $(`<div id="html_94372453c44b45f281fd5076a3b3ebf8" style="width: 100.0%; height: 100.0%;">Via Sant'Alberto 163 (Ravenna)   location: Atrio pt</div>`)[0];
+                popup_8aa73032711f6c859260c72991485af2.setContent(html_94372453c44b45f281fd5076a3b3ebf8);
+            
+        
+
+        marker_15906e7e80e07538153942ad3da29692.bindPopup(popup_8aa73032711f6c859260c72991485af2)
+        ;
+
+        
+    
+    
+            marker_15906e7e80e07538153942ad3da29692.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_7f20ab5e3f150a8a16439710561ac171 = L.marker(
+                [44.4343786, 12.1954308],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_a6ecaef2709cd277ea6e7cdd139e75ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_798e7b83d8b394339da4a6cfbe049a86 = $(`<div id="html_798e7b83d8b394339da4a6cfbe049a86" style="width: 100.0%; height: 100.0%;">Via Sant'Alberto 163 (Ravenna)   location: Nuova palazzina pt</div>`)[0];
+                popup_a6ecaef2709cd277ea6e7cdd139e75ee.setContent(html_798e7b83d8b394339da4a6cfbe049a86);
+            
+        
+
+        marker_7f20ab5e3f150a8a16439710561ac171.bindPopup(popup_a6ecaef2709cd277ea6e7cdd139e75ee)
+        ;
+
+        
+    
+    
+            marker_7f20ab5e3f150a8a16439710561ac171.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5e5225856452cb69def0adce8da07c33 = L.marker(
+                [44.060665, 12.5699537],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_e161efb99edaf68c44ee33825ab7e90e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e7697ab4f0a49a70de9f77963216585 = $(`<div id="html_4e7697ab4f0a49a70de9f77963216585" style="width: 100.0%; height: 100.0%;">Piazzetta Teatini 10 (Rimini)   location: 1°piano corridoio</div>`)[0];
+                popup_e161efb99edaf68c44ee33825ab7e90e.setContent(html_4e7697ab4f0a49a70de9f77963216585);
+            
+        
+
+        marker_5e5225856452cb69def0adce8da07c33.bindPopup(popup_e161efb99edaf68c44ee33825ab7e90e)
+        ;
+
+        
+    
+    
+            marker_5e5225856452cb69def0adce8da07c33.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_9bebf216d5f1d7977d6262c7d1a25dd6 = L.marker(
+                [44.0619874, 12.5699671],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_2f3a4dbedf4e8d18a6d20743c944b028 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8dbde79e2b1a0682239e5832e84e3cbb = $(`<div id="html_8dbde79e2b1a0682239e5832e84e3cbb" style="width: 100.0%; height: 100.0%;">Via Angherà 22 (Rimini)   location: Piano Terra n.51 - T13000 50°F B58A</div>`)[0];
+                popup_2f3a4dbedf4e8d18a6d20743c944b028.setContent(html_8dbde79e2b1a0682239e5832e84e3cbb);
+            
+        
+
+        marker_9bebf216d5f1d7977d6262c7d1a25dd6.bindPopup(popup_2f3a4dbedf4e8d18a6d20743c944b028)
+        ;
+
+        
+    
+    
+            marker_9bebf216d5f1d7977d6262c7d1a25dd6.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_b066042a954abea53022301eb75b274a = L.marker(
+                [44.0650184, 12.5681651],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_5cec625f132a5c68e8c6db8248c40965 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_78adf38a25bb87d6910311849e599bfb = $(`<div id="html_78adf38a25bb87d6910311849e599bfb" style="width: 100.0%; height: 100.0%;">Via dei Mille 39 (Rimini)   location: ingresso p.t.</div>`)[0];
+                popup_5cec625f132a5c68e8c6db8248c40965.setContent(html_78adf38a25bb87d6910311849e599bfb);
+            
+        
+
+        marker_b066042a954abea53022301eb75b274a.bindPopup(popup_5cec625f132a5c68e8c6db8248c40965)
+        ;
+
+        
+    
+    
+            marker_b066042a954abea53022301eb75b274a.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_09d97d93bcf7530dafbbc23ba8058fe9 = L.marker(
+                [44.060753, 12.5697045],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_f83414f9b0debaf900c5d4eac41ce222 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b46c449ddc8670f0f3d0aa9445ace32 = $(`<div id="html_1b46c449ddc8670f0f3d0aa9445ace32" style="width: 100.0%; height: 100.0%;">Via Quintino Sella 2/5 (Rimini)   location: Aule n.60 - T15600 40°F B58A</div>`)[0];
+                popup_f83414f9b0debaf900c5d4eac41ce222.setContent(html_1b46c449ddc8670f0f3d0aa9445ace32);
+            
+        
+
+        marker_09d97d93bcf7530dafbbc23ba8058fe9.bindPopup(popup_f83414f9b0debaf900c5d4eac41ce222)
+        ;
+
+        
+    
+    
+            marker_09d97d93bcf7530dafbbc23ba8058fe9.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_628ebba5f2179cfb530476062fcec5dd = L.marker(
+                [43.9148904, 12.6556975],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_151c2c6f915d37f574dca0fa31a4cbd9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e4c232c39bc986a7c1b173874c93b44 = $(`<div id="html_5e4c232c39bc986a7c1b173874c93b44" style="width: 100.0%; height: 100.0%;">Via Vittime Civili 5 (Rimini)   location: aula break biblioteca</div>`)[0];
+                popup_151c2c6f915d37f574dca0fa31a4cbd9.setContent(html_5e4c232c39bc986a7c1b173874c93b44);
+            
+        
+
+        marker_628ebba5f2179cfb530476062fcec5dd.bindPopup(popup_151c2c6f915d37f574dca0fa31a4cbd9)
+        ;
+
+        
+    
+    
+            marker_628ebba5f2179cfb530476062fcec5dd.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5573892f91a76901a18b8f66829fd336 = L.marker(
+                [44.4873268, 11.3280693],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_15f3eec149946a8fa01f413596f32419 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2771e821fd94a5cc7ce0da150a98f13e = $(`<div id="html_2771e821fd94a5cc7ce0da150a98f13e" style="width: 100.0%; height: 100.0%;">Viale del Risorgimento 4 (Bologna)   location: Palazzina seconda</div>`)[0];
+                popup_15f3eec149946a8fa01f413596f32419.setContent(html_2771e821fd94a5cc7ce0da150a98f13e);
+            
+        
+
+        marker_5573892f91a76901a18b8f66829fd336.bindPopup(popup_15f3eec149946a8fa01f413596f32419)
+        ;
+
+        
+    
+    
+            marker_5573892f91a76901a18b8f66829fd336.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_856e010b11c7dbd6514c7b15c8159160 = L.marker(
+                [44.4874917, 11.3291901],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_0982b359415abd611812c9d1fff5c24b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d0a01fb39ed1e3a5f62541c8a073033 = $(`<div id="html_0d0a01fb39ed1e3a5f62541c8a073033" style="width: 100.0%; height: 100.0%;">Viale del Risorgimento 2 (Bologna)   location: Corridoio terzo piano</div>`)[0];
+                popup_0982b359415abd611812c9d1fff5c24b.setContent(html_0d0a01fb39ed1e3a5f62541c8a073033);
+            
+        
+
+        marker_856e010b11c7dbd6514c7b15c8159160.bindPopup(popup_0982b359415abd611812c9d1fff5c24b)
+        ;
+
+        
+    
+    
+            marker_856e010b11c7dbd6514c7b15c8159160.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_b60c387f392f3228e7065edd4fa2cab1 = L.marker(
+                [44.4874917, 11.3291901],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_25c7f3fd31bd130a6f40c4998bc67ab0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_156b71db6da472962b703a952cef82f0 = $(`<div id="html_156b71db6da472962b703a952cef82f0" style="width: 100.0%; height: 100.0%;">Viale del Risorgimento 2 (Bologna)   location: Sala ristoro pt</div>`)[0];
+                popup_25c7f3fd31bd130a6f40c4998bc67ab0.setContent(html_156b71db6da472962b703a952cef82f0);
+            
+        
+
+        marker_b60c387f392f3228e7065edd4fa2cab1.bindPopup(popup_25c7f3fd31bd130a6f40c4998bc67ab0)
+        ;
+
+        
+    
+    
+            marker_b60c387f392f3228e7065edd4fa2cab1.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a4d794c0a4ed3f36817695483a5356a6 = L.marker(
+                [44.4873268, 11.3280693],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_bac3bf0a424d84c655571cea2311feb5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fcc6127d203cb4b6c13e81e7bde3fa09 = $(`<div id="html_fcc6127d203cb4b6c13e81e7bde3fa09" style="width: 100.0%; height: 100.0%;">Viale del Risorgimento 4 (Bologna)   location: Atrio Palazzina Principale</div>`)[0];
+                popup_bac3bf0a424d84c655571cea2311feb5.setContent(html_fcc6127d203cb4b6c13e81e7bde3fa09);
+            
+        
+
+        marker_a4d794c0a4ed3f36817695483a5356a6.bindPopup(popup_bac3bf0a424d84c655571cea2311feb5)
+        ;
+
+        
+    
+    
+            marker_a4d794c0a4ed3f36817695483a5356a6.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_8a9d178af302f83cc8cd8c1fa2f3c5fb = L.marker(
+                [44.4924946, 11.3588002],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_9fd6893adb8007cd962ea889f60aee02 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0baf31166cbf0f57e231b3a4d75aa380 = $(`<div id="html_0baf31166cbf0f57e231b3a4d75aa380" style="width: 100.0%; height: 100.0%;">Via Massarenti 9 (Bologna)   location: Corridoio 2° p.</div>`)[0];
+                popup_9fd6893adb8007cd962ea889f60aee02.setContent(html_0baf31166cbf0f57e231b3a4d75aa380);
+            
+        
+
+        marker_8a9d178af302f83cc8cd8c1fa2f3c5fb.bindPopup(popup_9fd6893adb8007cd962ea889f60aee02)
+        ;
+
+        
+    
+    
+            marker_8a9d178af302f83cc8cd8c1fa2f3c5fb.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d670f043318d81f330957e22706742a4 = L.marker(
+                [44.4905579, 11.3478296],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_249833af6dccac06f5fdc53bab11ad81 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_70e4bde6819872d9db3a7e357978cd0a = $(`<div id="html_70e4bde6819872d9db3a7e357978cd0a" style="width: 100.0%; height: 100.0%;">Piazza San Giovanni in Monte 2 (Bologna)   location: 2° p. Dip. Paleografia</div>`)[0];
+                popup_249833af6dccac06f5fdc53bab11ad81.setContent(html_70e4bde6819872d9db3a7e357978cd0a);
+            
+        
+
+        marker_d670f043318d81f330957e22706742a4.bindPopup(popup_249833af6dccac06f5fdc53bab11ad81)
+        ;
+
+        
+    
+    
+            marker_d670f043318d81f330957e22706742a4.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1c4f1416372eeea53af1587454fc98d1 = L.marker(
+                [44.4905579, 11.3478296],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_651dde264e18da1e062f22a20c1a71d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97a2a4c1439571decdc939b3885167ab = $(`<div id="html_97a2a4c1439571decdc939b3885167ab" style="width: 100.0%; height: 100.0%;">Piazza San Giovanni in Monte 2 (Bologna)   location: Area ristoro pt</div>`)[0];
+                popup_651dde264e18da1e062f22a20c1a71d5.setContent(html_97a2a4c1439571decdc939b3885167ab);
+            
+        
+
+        marker_1c4f1416372eeea53af1587454fc98d1.bindPopup(popup_651dde264e18da1e062f22a20c1a71d5)
+        ;
+
+        
+    
+    
+            marker_1c4f1416372eeea53af1587454fc98d1.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_91fab435348fa7b4b52eb5fb51ff5b6a = L.marker(
+                [44.4905579, 11.3478296],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_31bd7c8c0760cbfb578bda1188b8178b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d0bc6d75f60eb36ffedfebcc78c6444 = $(`<div id="html_9d0bc6d75f60eb36ffedfebcc78c6444" style="width: 100.0%; height: 100.0%;">Piazza San Giovanni in Monte 2 (Bologna)   location: Sala ristoro interrato</div>`)[0];
+                popup_31bd7c8c0760cbfb578bda1188b8178b.setContent(html_9d0bc6d75f60eb36ffedfebcc78c6444);
+            
+        
+
+        marker_91fab435348fa7b4b52eb5fb51ff5b6a.bindPopup(popup_31bd7c8c0760cbfb578bda1188b8178b)
+        ;
+
+        
+    
+    
+            marker_91fab435348fa7b4b52eb5fb51ff5b6a.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_528b4fb2cd29760a26c94f8cb3871d5e = L.marker(
+                [44.4883007, 11.3549525],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_c37661e15a549ee2ba39ff3fc986bc54 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_55f5a06c74df015623e318b3e02af782 = $(`<div id="html_55f5a06c74df015623e318b3e02af782" style="width: 100.0%; height: 100.0%;">Piazzetta Giorgio Morandi 2 (Bologna)   location: Dip. Arti Visive</div>`)[0];
+                popup_c37661e15a549ee2ba39ff3fc986bc54.setContent(html_55f5a06c74df015623e318b3e02af782);
+            
+        
+
+        marker_528b4fb2cd29760a26c94f8cb3871d5e.bindPopup(popup_c37661e15a549ee2ba39ff3fc986bc54)
+        ;
+
+        
+    
+    
+            marker_528b4fb2cd29760a26c94f8cb3871d5e.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d82c88ba1cf4b456a1c97de7ea98457a = L.marker(
+                [44.1831043, 11.5017001],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_837fb4b2f3e623341f744bdbe6c67a85 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a7f89601e3a98af3d993305f81b72c4c = $(`<div id="html_a7f89601e3a98af3d993305f81b72c4c" style="width: 100.0%; height: 100.0%;">Via dei Bersaglieri, 6 (Bologna)   location: atrio</div>`)[0];
+                popup_837fb4b2f3e623341f744bdbe6c67a85.setContent(html_a7f89601e3a98af3d993305f81b72c4c);
+            
+        
+
+        marker_d82c88ba1cf4b456a1c97de7ea98457a.bindPopup(popup_837fb4b2f3e623341f744bdbe6c67a85)
+        ;
+
+        
+    
+    
+            marker_d82c88ba1cf4b456a1c97de7ea98457a.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_dce0b1a4ece21c5ee2e978f04cd39252 = L.marker(
+                [44.4905043, 11.3554584],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_6c59db547df536e9f7d2389eee3eabf1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a972f75592bfb20786c9c8fba06bcdf0 = $(`<div id="html_a972f75592bfb20786c9c8fba06bcdf0" style="width: 100.0%; height: 100.0%;">Strada Maggiore (Bologna)   location: Aule 2-3-4</div>`)[0];
+                popup_6c59db547df536e9f7d2389eee3eabf1.setContent(html_a972f75592bfb20786c9c8fba06bcdf0);
+            
+        
+
+        marker_dce0b1a4ece21c5ee2e978f04cd39252.bindPopup(popup_6c59db547df536e9f7d2389eee3eabf1)
+        ;
+
+        
+    
+    
+            marker_dce0b1a4ece21c5ee2e978f04cd39252.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_8653acf5b925e9f485cdcffa9cb59297 = L.marker(
+                [44.4905043, 11.3554584],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_e9bcae8fba9518c5858b21bf1316e870 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c47041c6e8d241b1d19297de3ec857ba = $(`<div id="html_c47041c6e8d241b1d19297de3ec857ba" style="width: 100.0%; height: 100.0%;">Strada Maggiore (Bologna)   location: Aule 5-6-7</div>`)[0];
+                popup_e9bcae8fba9518c5858b21bf1316e870.setContent(html_c47041c6e8d241b1d19297de3ec857ba);
+            
+        
+
+        marker_8653acf5b925e9f485cdcffa9cb59297.bindPopup(popup_e9bcae8fba9518c5858b21bf1316e870)
+        ;
+
+        
+    
+    
+            marker_8653acf5b925e9f485cdcffa9cb59297.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_68f5a0d82aa1cf61fe39483b93d23e05 = L.marker(
+                [44.4896271, 11.3490375],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_b9f0cd66d50c9c3a2aa28c1501c581b9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca557e0a784a0fa2c825ed2fb2be9673 = $(`<div id="html_ca557e0a784a0fa2c825ed2fb2be9673" style="width: 100.0%; height: 100.0%;">Via Cartoleria 5 (Bologna)   location: 1° p.</div>`)[0];
+                popup_b9f0cd66d50c9c3a2aa28c1501c581b9.setContent(html_ca557e0a784a0fa2c825ed2fb2be9673);
+            
+        
+
+        marker_68f5a0d82aa1cf61fe39483b93d23e05.bindPopup(popup_b9f0cd66d50c9c3a2aa28c1501c581b9)
+        ;
+
+        
+    
+    
+            marker_68f5a0d82aa1cf61fe39483b93d23e05.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_c0211589e882c76a0a75f4e09d0b97e6 = L.marker(
+                [44.4896271, 11.3490375],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_9779e524560113de1d91dda21128e091 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7083ecea2ad776818da6b6012df2d937 = $(`<div id="html_7083ecea2ad776818da6b6012df2d937" style="width: 100.0%; height: 100.0%;">Via Cartoleria 5 (Bologna)   location: Pt scala b</div>`)[0];
+                popup_9779e524560113de1d91dda21128e091.setContent(html_7083ecea2ad776818da6b6012df2d937);
+            
+        
+
+        marker_c0211589e882c76a0a75f4e09d0b97e6.bindPopup(popup_9779e524560113de1d91dda21128e091)
+        ;
+
+        
+    
+    
+            marker_c0211589e882c76a0a75f4e09d0b97e6.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_894419177c6dcbaf618f09d7f5376a24 = L.marker(
+                [44.4935981, 11.3539349],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_530b3eae46c817e92eef70e1eeab4096 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a02f7bb8e00545a63e0a42af85fa79ba = $(`<div id="html_a02f7bb8e00545a63e0a42af85fa79ba" style="width: 100.0%; height: 100.0%;">Via San Vitale 59 (Bologna)   location: Pt Corridoio</div>`)[0];
+                popup_530b3eae46c817e92eef70e1eeab4096.setContent(html_a02f7bb8e00545a63e0a42af85fa79ba);
+            
+        
+
+        marker_894419177c6dcbaf618f09d7f5376a24.bindPopup(popup_530b3eae46c817e92eef70e1eeab4096)
+        ;
+
+        
+    
+    
+            marker_894419177c6dcbaf618f09d7f5376a24.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1effaab8c7534c8c1f17d940746a307e = L.marker(
+                [44.4981949, 11.3554439],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_ddf6aafae0a54cc0d40bb60289bc8317 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d9196001b0c4ae4d7daa4bf140d7e13 = $(`<div id="html_4d9196001b0c4ae4d7daa4bf140d7e13" style="width: 100.0%; height: 100.0%;">Piazza di Porta San Donato 1 (Bologna)   location: Interrato sala ristoro</div>`)[0];
+                popup_ddf6aafae0a54cc0d40bb60289bc8317.setContent(html_4d9196001b0c4ae4d7daa4bf140d7e13);
+            
+        
+
+        marker_1effaab8c7534c8c1f17d940746a307e.bindPopup(popup_ddf6aafae0a54cc0d40bb60289bc8317)
+        ;
+
+        
+    
+    
+            marker_1effaab8c7534c8c1f17d940746a307e.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_2533d2d0b3741e1233e1c012c8c3d7a2 = L.marker(
+                [44.4979542, 11.3557812],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_a00a389e05838bc07225899f30b07816 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2c8337d01fcb8ba793d91e45da64d2c = $(`<div id="html_a2c8337d01fcb8ba793d91e45da64d2c" style="width: 100.0%; height: 100.0%;">Piazza di porta San Donato 5 (Bologna)   location: Interrato</div>`)[0];
+                popup_a00a389e05838bc07225899f30b07816.setContent(html_a2c8337d01fcb8ba793d91e45da64d2c);
+            
+        
+
+        marker_2533d2d0b3741e1233e1c012c8c3d7a2.bindPopup(popup_a00a389e05838bc07225899f30b07816)
+        ;
+
+        
+    
+    
+            marker_2533d2d0b3741e1233e1c012c8c3d7a2.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_6ebbb74564db8ade5e22e0ea5ae1c10c = L.marker(
+                [44.4972503, 11.3524628],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_8f0821d5a4a93fd5ba368755eaaa6da9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_424df19bfb3c1fff652209b06c1b8d3b = $(`<div id="html_424df19bfb3c1fff652209b06c1b8d3b" style="width: 100.0%; height: 100.0%;">Piazza Scaravilli 2 (Bologna)   location: Atrio 2° p.</div>`)[0];
+                popup_8f0821d5a4a93fd5ba368755eaaa6da9.setContent(html_424df19bfb3c1fff652209b06c1b8d3b);
+            
+        
+
+        marker_6ebbb74564db8ade5e22e0ea5ae1c10c.bindPopup(popup_8f0821d5a4a93fd5ba368755eaaa6da9)
+        ;
+
+        
+    
+    
+            marker_6ebbb74564db8ade5e22e0ea5ae1c10c.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_699ceed148a22f37cdb81e2d107e68c2 = L.marker(
+                [44.4976072, 11.3522848],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_1377413fbc522d81bd4b3d51f536c378 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5c774a6d621e969cdf638ce14c71ba3 = $(`<div id="html_b5c774a6d621e969cdf638ce14c71ba3" style="width: 100.0%; height: 100.0%;">Via Belle Arti 41 (Bologna)   location: 3° p.</div>`)[0];
+                popup_1377413fbc522d81bd4b3d51f536c378.setContent(html_b5c774a6d621e969cdf638ce14c71ba3);
+            
+        
+
+        marker_699ceed148a22f37cdb81e2d107e68c2.bindPopup(popup_1377413fbc522d81bd4b3d51f536c378)
+        ;
+
+        
+    
+    
+            marker_699ceed148a22f37cdb81e2d107e68c2.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_5538163c9aa9edea7c242a3fb6d15644 = L.marker(
+                [44.4986823, 11.3533925],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_ae398eb7a7e64f7212cc2160747ba202 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_895c0e036d5c2ed330df232683bf2a47 = $(`<div id="html_895c0e036d5c2ed330df232683bf2a47" style="width: 100.0%; height: 100.0%;">Via Irnerio 49 (Bologna)   location: Atrio ingresso</div>`)[0];
+                popup_ae398eb7a7e64f7212cc2160747ba202.setContent(html_895c0e036d5c2ed330df232683bf2a47);
+            
+        
+
+        marker_5538163c9aa9edea7c242a3fb6d15644.bindPopup(popup_ae398eb7a7e64f7212cc2160747ba202)
+        ;
+
+        
+    
+    
+            marker_5538163c9aa9edea7c242a3fb6d15644.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_12629e89de4c034b1f744b3ce456dfb0 = L.marker(
+                [44.4960979, 11.3500934],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_e64db26377d6d46acb703895d91fb253 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8934ad84c1b0aaca8c9a45ab51779c04 = $(`<div id="html_8934ad84c1b0aaca8c9a45ab51779c04" style="width: 100.0%; height: 100.0%;">Via Zamboni 26 (Bologna)   location: Sala Ristoro 1° p.</div>`)[0];
+                popup_e64db26377d6d46acb703895d91fb253.setContent(html_8934ad84c1b0aaca8c9a45ab51779c04);
+            
+        
+
+        marker_12629e89de4c034b1f744b3ce456dfb0.bindPopup(popup_e64db26377d6d46acb703895d91fb253)
+        ;
+
+        
+    
+    
+            marker_12629e89de4c034b1f744b3ce456dfb0.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d39b4a9a20124279f272529c1bbfda19 = L.marker(
+                [44.4965321, 11.3511481],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_f526b92a742b7fc46aae49075ea6ba56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e1fb35558f4e359add28e884ff20c145 = $(`<div id="html_e1fb35558f4e359add28e884ff20c145" style="width: 100.0%; height: 100.0%;">Via Zamboni 32 (Bologna)   location: Atrio Port.Aule</div>`)[0];
+                popup_f526b92a742b7fc46aae49075ea6ba56.setContent(html_e1fb35558f4e359add28e884ff20c145);
+            
+        
+
+        marker_d39b4a9a20124279f272529c1bbfda19.bindPopup(popup_f526b92a742b7fc46aae49075ea6ba56)
+        ;
+
+        
+    
+    
+            marker_d39b4a9a20124279f272529c1bbfda19.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_f6f82bfcbf0a9645e5f355496f8c74cb = L.marker(
+                [44.4966654, 11.3515389],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_e91f2f9a2f994c1e91b71f242802f9f9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e96ec6208acf504da860cddd845e02ea = $(`<div id="html_e96ec6208acf504da860cddd845e02ea" style="width: 100.0%; height: 100.0%;">Via Zamboni 36 (Bologna)   location: Sala ristoro</div>`)[0];
+                popup_e91f2f9a2f994c1e91b71f242802f9f9.setContent(html_e96ec6208acf504da860cddd845e02ea);
+            
+        
+
+        marker_f6f82bfcbf0a9645e5f355496f8c74cb.bindPopup(popup_e91f2f9a2f994c1e91b71f242802f9f9)
+        ;
+
+        
+    
+    
+            marker_f6f82bfcbf0a9645e5f355496f8c74cb.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_40bf7b87581bb03b679f187deb71c668 = L.marker(
+                [44.4977217, 11.3558548],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_222fc321c5dcd725d88a83f073b7c591 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c028e1ea4f39da2ec909a7d90ad77c19 = $(`<div id="html_c028e1ea4f39da2ec909a7d90ad77c19" style="width: 100.0%; height: 100.0%;">Via Zamboni 67 (Bologna)   location: Atrio pt</div>`)[0];
+                popup_222fc321c5dcd725d88a83f073b7c591.setContent(html_c028e1ea4f39da2ec909a7d90ad77c19);
+            
+        
+
+        marker_40bf7b87581bb03b679f187deb71c668.bindPopup(popup_222fc321c5dcd725d88a83f073b7c591)
+        ;
+
+        
+    
+    
+            marker_40bf7b87581bb03b679f187deb71c668.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_62ab6a45a828995853d12ef40aa5b53a = L.marker(
+                [44.4968209, 11.35163],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_c2f03e47c049012633b18654c4cf20e6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b23805315c40c8b0edc810fb03ca245 = $(`<div id="html_4b23805315c40c8b0edc810fb03ca245" style="width: 100.0%; height: 100.0%;">Via Zamboni 38 (Bologna)   location: Atrio sala ristoro</div>`)[0];
+                popup_c2f03e47c049012633b18654c4cf20e6.setContent(html_4b23805315c40c8b0edc810fb03ca245);
+            
+        
+
+        marker_62ab6a45a828995853d12ef40aa5b53a.bindPopup(popup_c2f03e47c049012633b18654c4cf20e6)
+        ;
+
+        
+    
+    
+            marker_62ab6a45a828995853d12ef40aa5b53a.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ff210f4c3686f952448970793bac6a36 = L.marker(
+                [44.4964888, 11.3484837],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_7b87383ab2e720a5e9cee7c05281331e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a49c1592dd4ae61f5d6221d5d6e11bff = $(`<div id="html_a49c1592dd4ae61f5d6221d5d6e11bff" style="width: 100.0%; height: 100.0%;">Via Marsala, 26 (Bologna)   location: Area Ristoro</div>`)[0];
+                popup_7b87383ab2e720a5e9cee7c05281331e.setContent(html_a49c1592dd4ae61f5d6221d5d6e11bff);
+            
+        
+
+        marker_ff210f4c3686f952448970793bac6a36.bindPopup(popup_7b87383ab2e720a5e9cee7c05281331e)
+        ;
+
+        
+    
+    
+            marker_ff210f4c3686f952448970793bac6a36.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_87f63b09bda06a24334a4560768148d9 = L.marker(
+                [44.4953664, 11.3545492],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_1fa42e28ba092795478ac2888a5e3f1c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_661b5d13060a8349da2f6e93987e27db = $(`<div id="html_661b5d13060a8349da2f6e93987e27db" style="width: 100.0%; height: 100.0%;">Via Belmeloro 14 (Bologna)   location: Atrio</div>`)[0];
+                popup_1fa42e28ba092795478ac2888a5e3f1c.setContent(html_661b5d13060a8349da2f6e93987e27db);
+            
+        
+
+        marker_87f63b09bda06a24334a4560768148d9.bindPopup(popup_1fa42e28ba092795478ac2888a5e3f1c)
+        ;
+
+        
+    
+    
+            marker_87f63b09bda06a24334a4560768148d9.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_c8e6a44ee329ed88af7c1b813ca89fda = L.marker(
+                [44.496743, 11.3551933],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_40bb8140858b9d4806779bb70dc96f4e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ecc8a2784e6a06781d563786feae946 = $(`<div id="html_8ecc8a2784e6a06781d563786feae946" style="width: 100.0%; height: 100.0%;">Via San Giacomo 12 (Bologna)   location: Atrio ingresso</div>`)[0];
+                popup_40bb8140858b9d4806779bb70dc96f4e.setContent(html_8ecc8a2784e6a06781d563786feae946);
+            
+        
+
+        marker_c8e6a44ee329ed88af7c1b813ca89fda.bindPopup(popup_40bb8140858b9d4806779bb70dc96f4e)
+        ;
+
+        
+    
+    
+            marker_c8e6a44ee329ed88af7c1b813ca89fda.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_c1895bf5a194c11ef9a1bcef1fe11d59 = L.marker(
+                [44.4951247, 11.3566157],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_67f5552b3d0b2c31a7a9586b14f4dd7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_45d474bb1f685d516c4abc1a7b8c70a8 = $(`<div id="html_45d474bb1f685d516c4abc1a7b8c70a8" style="width: 100.0%; height: 100.0%;">Viale Quirico Filopanti, 9 (Bologna)   location: Sala ristoro 1° piano</div>`)[0];
+                popup_67f5552b3d0b2c31a7a9586b14f4dd7d.setContent(html_45d474bb1f685d516c4abc1a7b8c70a8);
+            
+        
+
+        marker_c1895bf5a194c11ef9a1bcef1fe11d59.bindPopup(popup_67f5552b3d0b2c31a7a9586b14f4dd7d)
+        ;
+
+        
+    
+    
+            marker_c1895bf5a194c11ef9a1bcef1fe11d59.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_7267fab7abe3aeeed9e846a2bc053a51 = L.marker(
+                [44.496816, 11.3557625],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_62b5aefa291cc58424441e58aa79f7f9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_26555badea7f80f26109f509247a861a = $(`<div id="html_26555badea7f80f26109f509247a861a" style="width: 100.0%; height: 100.0%;">Via San Giacomo 14 (Bologna)   location: Interrato</div>`)[0];
+                popup_62b5aefa291cc58424441e58aa79f7f9.setContent(html_26555badea7f80f26109f509247a861a);
+            
+        
+
+        marker_7267fab7abe3aeeed9e846a2bc053a51.bindPopup(popup_62b5aefa291cc58424441e58aa79f7f9)
+        ;
+
+        
+    
+    
+            marker_7267fab7abe3aeeed9e846a2bc053a51.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_dff6f35f1b24b38aab03a08c5e67a571 = L.marker(
+                [44.4953664, 11.3545492],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_05a18806b51c3e2496103ddfce2f55e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f5d265d7a9d8787bf7155518061dab94 = $(`<div id="html_f5d265d7a9d8787bf7155518061dab94" style="width: 100.0%; height: 100.0%;">Via Belmeloro 14 (Bologna)   location: Palazzina B</div>`)[0];
+                popup_05a18806b51c3e2496103ddfce2f55e0.setContent(html_f5d265d7a9d8787bf7155518061dab94);
+            
+        
+
+        marker_dff6f35f1b24b38aab03a08c5e67a571.bindPopup(popup_05a18806b51c3e2496103ddfce2f55e0)
+        ;
+
+        
+    
+    
+            marker_dff6f35f1b24b38aab03a08c5e67a571.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d526fb7f91974ddef066f2d7cde48a74 = L.marker(
+                [44.4953664, 11.3545492],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_2e9af0b0d561817dbdfaca30d0b6d46f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9c201e4392be99cba0587483bff4924 = $(`<div id="html_e9c201e4392be99cba0587483bff4924" style="width: 100.0%; height: 100.0%;">Via Belmeloro 12 (Bologna)   location: 1° p.</div>`)[0];
+                popup_2e9af0b0d561817dbdfaca30d0b6d46f.setContent(html_e9c201e4392be99cba0587483bff4924);
+            
+        
+
+        marker_d526fb7f91974ddef066f2d7cde48a74.bindPopup(popup_2e9af0b0d561817dbdfaca30d0b6d46f)
+        ;
+
+        
+    
+    
+            marker_d526fb7f91974ddef066f2d7cde48a74.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_4fa0ec21e0276740fb1a5a6e70b982fb = L.marker(
+                [44.497006, 11.3565574],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_f107bcc38083dfd7846e6281340eb734 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e6de9fe588ed3786b163bed60e693998 = $(`<div id="html_e6de9fe588ed3786b163bed60e693998" style="width: 100.0%; height: 100.0%;">Viale Quirico Filopanti, 3 (Bologna)   location: Corridoio 1° p.</div>`)[0];
+                popup_f107bcc38083dfd7846e6281340eb734.setContent(html_e6de9fe588ed3786b163bed60e693998);
+            
+        
+
+        marker_4fa0ec21e0276740fb1a5a6e70b982fb.bindPopup(popup_f107bcc38083dfd7846e6281340eb734)
+        ;
+
+        
+    
+    
+            marker_4fa0ec21e0276740fb1a5a6e70b982fb.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_2ee0c6e657c70d734a049b2b936647d7 = L.marker(
+                [44.4954534, 11.3549797],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_37a95b9c5607853bc5bc24066bb2e212 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cbab96a67e4e9d45e07b66f659a6e408 = $(`<div id="html_cbab96a67e4e9d45e07b66f659a6e408" style="width: 100.0%; height: 100.0%;">Via Belmeloro 10 (Bologna)   location: 1° p.</div>`)[0];
+                popup_37a95b9c5607853bc5bc24066bb2e212.setContent(html_cbab96a67e4e9d45e07b66f659a6e408);
+            
+        
+
+        marker_2ee0c6e657c70d734a049b2b936647d7.bindPopup(popup_37a95b9c5607853bc5bc24066bb2e212)
+        ;
+
+        
+    
+    
+            marker_2ee0c6e657c70d734a049b2b936647d7.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1a6d4ca8eb229b7684963d62fd4e6ea9 = L.marker(
+                [44.3088053, 11.8972609],
+                {
+}
+            ).addTo(map_5bcb3ebf194cbccd47ce383faa5e9f6b);
+        
+    
+        var popup_209fd84f1188cdfc5755922a7ff58404 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7c32c368ab4c91d62361cfa1f0d0017a = $(`<div id="html_7c32c368ab4c91d62361cfa1f0d0017a" style="width: 100.0%; height: 100.0%;">Via Granarolo 62 (Faenza)   location: Corridoio aule piano terra</div>`)[0];
+                popup_209fd84f1188cdfc5755922a7ff58404.setContent(html_7c32c368ab4c91d62361cfa1f0d0017a);
+            
+        
+
+        marker_1a6d4ca8eb229b7684963d62fd4e6ea9.bindPopup(popup_209fd84f1188cdfc5755922a7ff58404)
+        ;
+
+        
+    
+    
+            marker_1a6d4ca8eb229b7684963d62fd4e6ea9.bindTooltip(
+                `<div>
+                     Clicca per info
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
